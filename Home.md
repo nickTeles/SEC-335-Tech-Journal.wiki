@@ -1,1 +1,3 @@
 Welcome to the SEC-335-Tech-Journal wiki!
+
+[Lab 1-2](https://github.com/nickTeles/SEC-335-Tech-Journal/wiki/LAB-1.2)
