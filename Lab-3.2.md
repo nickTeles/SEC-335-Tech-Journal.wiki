@@ -1,0 +1,1 @@
+Nessus is a very useful tool and you can access it through https://ip_address:8834 by default.  If it is on the same system that you are using, use https://127.0.0.1:8834 since it can be brought up using the loopback address too.  The VMs that we have can act up with Nessus from time to time.  I had to spin up a new VM in order to complete this lab.
