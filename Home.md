@@ -13,3 +13,5 @@ Welcome to the SEC-335-Tech-Journal wiki!
 [Lab 5-1](https://github.com/nickTeles/SEC-335-Tech-Journal/wiki/Lab-5.1)
 
 [Lab 8-1](https://github.com/nickTeles/SEC-335-Tech-Journal/wiki/Lab-8.1)
+
+[Lab 9-1](https://github.com/nickTeles/SEC-335-Tech-Journal/wiki/Lab-9.1)
